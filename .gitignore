@@ -1,0 +1,22 @@
+# Xcode / SwiftPM
+.DS_Store
+*.xcuserstate
+.xcodeproj/project.xcworkspace/
+.xcodeproj/xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+*.xccheckout
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+VolumeIcon.icns
+
+# Build outputs
+*.app
+*.ipa
+*.dSYM/
