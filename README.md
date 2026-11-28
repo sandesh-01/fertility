@@ -9,6 +9,7 @@ A SwiftUI fertility tracking app for iOS.
 - **Cycle phase detection** — Shows current phase: Menstrual, Follicular, Ovulation, or Luteal
 - **Cycle statistics** — Average cycle length, period length, and next period prediction
 - **Symptom tracking** — Track cramps, bloating, mood swings, fatigue, and more
+- **Settings & Preferences** — Theme, language, notifications, cycle defaults, privacy, data export
 - **Local storage** — All data saved privately on device via UserDefaults
 
 ## Requirements
